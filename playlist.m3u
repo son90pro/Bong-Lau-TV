@@ -1,22 +1,4 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0" refreshrate="30"
-#EXTINF:-1 tvg-name="FC Cincinnati vs Nashville SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131611_88284967.png" group-title="⚽ Bóng Đá",[06:30 29/11] FC Cincinnati vs Nashville SC (Chuối Chao) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="FC Cincinnati vs Nashville SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131611_88284967.png" group-title="⚽ Bóng Đá",[06:30 29/11] FC Cincinnati vs Nashville SC (Chuối Chao) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="FC Cincinnati vs Nashville SC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131611_88284967.png" group-title="⚽ Bóng Đá",[06:30 29/11] FC Cincinnati vs Nashville SC (Chuối Chao) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Los Angeles FC vs St. Louis City" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131610_3c117687.png" group-title="⚽ Bóng Đá",[08:30 29/11] Los Angeles FC vs St. Louis City (Chuối Sấy) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Los Angeles FC vs St. Louis City" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131610_3c117687.png" group-title="⚽ Bóng Đá",[08:30 29/11] Los Angeles FC vs St. Louis City (Chuối Sấy) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Los Angeles FC vs St. Louis City" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131610_3c117687.png" group-title="⚽ Bóng Đá",[08:30 29/11] Los Angeles FC vs St. Louis City (Chuối Sấy) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Thanh Hóa vs Trường Tươi Đồng Nai" tvg-logo="https://media.chuoichientv.net/media/20250817_040540_cdc05b23.png" group-title="⚽ Bóng Đá",[17:00 29/11] Thanh Hóa vs Trường Tươi Đồng Nai (Chuối Chao) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
@@ -188,24 +170,6 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|
 #EXTINF:-1 tvg-name="Cruz Azul vs Leon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png" group-title="⚽ Bóng Đá",[10:00 30/11] Cruz Azul vs Leon (Chuối Sấy) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Okayama Seagulls W vs Hisamitsu Springs W" tvg-logo="https://media.chuoichientv.net/media/20251009_205314_04bcc920.png" group-title="🏐 Bóng Chuyền",[10:00 29/11] Okayama Seagulls W vs Hisamitsu Springs W (Chuối Lửa) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Okayama Seagulls W vs Hisamitsu Springs W" tvg-logo="https://media.chuoichientv.net/media/20251009_205314_04bcc920.png" group-title="🏐 Bóng Chuyền",[10:00 29/11] Okayama Seagulls W vs Hisamitsu Springs W (Chuối Lửa) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Okayama Seagulls W vs Hisamitsu Springs W" tvg-logo="https://media.chuoichientv.net/media/20251009_205314_04bcc920.png" group-title="🏐 Bóng Chuyền",[10:00 29/11] Okayama Seagulls W vs Hisamitsu Springs W (Chuối Lửa) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Công An Nhân Dân vs Ninh Bình FC" tvg-logo="https://media.chuoichientv.net/media/20261128_111723_dae39713.jpg" group-title="🏐 Bóng Chuyền",[14:00 29/11] Công An Nhân Dân vs Ninh Bình FC (Chuối Tây) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Công An Nhân Dân vs Ninh Bình FC" tvg-logo="https://media.chuoichientv.net/media/20261128_111723_dae39713.jpg" group-title="🏐 Bóng Chuyền",[14:00 29/11] Công An Nhân Dân vs Ninh Bình FC (Chuối Tây) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Công An Nhân Dân vs Ninh Bình FC" tvg-logo="https://media.chuoichientv.net/media/20261128_111723_dae39713.jpg" group-title="🏐 Bóng Chuyền",[14:00 29/11] Công An Nhân Dân vs Ninh Bình FC (Chuối Tây) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Ninh Bình    vs XMLS Thanh Hóa" tvg-logo="https://media.chuoichientv.net/media/20261128_111830_dae39713.jpg" group-title="🏐 Bóng Chuyền",[16:30 29/11] Ninh Bình    vs XMLS Thanh Hóa (Chuối Kem) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
