@@ -1,31 +1,4 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0" refreshrate="30"
-#EXTINF:-1 tvg-name="Independiente Medellín vs Once Caldas" tvg-logo="https://media.chuoichientv.net/media/20260930_011303_48ab49d9.png" group-title="⚽ Bóng Đá",[06:30 30/11] Independiente Medellín vs Once Caldas (Chuối Sấy) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Independiente Medellín vs Once Caldas" tvg-logo="https://media.chuoichientv.net/media/20260930_011303_48ab49d9.png" group-title="⚽ Bóng Đá",[06:30 30/11] Independiente Medellín vs Once Caldas (Chuối Sấy) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Independiente Medellín vs Once Caldas" tvg-logo="https://media.chuoichientv.net/media/20260930_011303_48ab49d9.png" group-title="⚽ Bóng Đá",[06:30 30/11] Independiente Medellín vs Once Caldas (Chuối Sấy) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Guadalajara Chivas vs Pachuca" tvg-logo="https://media.chuoichientv.net/media/20260724_223350_d469c078.png" group-title="⚽ Bóng Đá",[08:07 30/11] Guadalajara Chivas vs Pachuca (Chuối Tây) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Guadalajara Chivas vs Pachuca" tvg-logo="https://media.chuoichientv.net/media/20260724_223350_d469c078.png" group-title="⚽ Bóng Đá",[08:07 30/11] Guadalajara Chivas vs Pachuca (Chuối Tây) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Guadalajara Chivas vs Pachuca" tvg-logo="https://media.chuoichientv.net/media/20260724_223350_d469c078.png" group-title="⚽ Bóng Đá",[08:07 30/11] Guadalajara Chivas vs Pachuca (Chuối Tây) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Cruz Azul vs Leon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png" group-title="⚽ Bóng Đá",[10:00 30/11] Cruz Azul vs Leon (Chuối Kem) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Cruz Azul vs Leon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png" group-title="⚽ Bóng Đá",[10:00 30/11] Cruz Azul vs Leon (Chuối Kem) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Cruz Azul vs Leon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133409_6f6ed437.png" group-title="⚽ Bóng Đá",[10:00 30/11] Cruz Azul vs Leon (Chuối Kem) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Batavia FC vs PSMS Medan" tvg-logo="https://media.chuoichientv.net/media/20261125_083956_84a39aa9.jpg" group-title="⚽ Bóng Đá",[15:30 30/11] Batavia FC vs PSMS Medan (Chuối Nhỏ) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
@@ -143,15 +116,6 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|
 #EXTINF:-1 tvg-name="Benfica vs Famalicao" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125615_d2992d75.png" group-title="⚽ Bóng Đá",[03:15 01/12] Benfica vs Famalicao (Chuối Tây) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Lavie Tây Ninh vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20251007_195306_687862cf.png" group-title="🏐 Bóng Chuyền",[14:00 30/11] Lavie Tây Ninh vs Quân Đội (Chuối Lửa) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Lavie Tây Ninh vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20251007_195306_687862cf.png" group-title="🏐 Bóng Chuyền",[14:00 30/11] Lavie Tây Ninh vs Quân Đội (Chuối Lửa) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Lavie Tây Ninh vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20251007_195306_687862cf.png" group-title="🏐 Bóng Chuyền",[14:00 30/11] Lavie Tây Ninh vs Quân Đội (Chuối Lửa) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Vĩnh Long vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20261128_125331_dae39713.jpg" group-title="🏐 Bóng Chuyền",[16:30 30/11] Vĩnh Long vs Quân Đội (Chuối Tây) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
