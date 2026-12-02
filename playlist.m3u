@@ -1,163 +1,217 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0" refreshrate="30"
-#EXTINF:-1 tvg-name="Beijing Guoan vs Ratchaburi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133504_eae218ac.png" group-title="⚽ Bóng Đá",[19:15 01/12] Beijing Guoan vs Ratchaburi (Chuối Tây) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Beijing Guoan vs Ratchaburi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133504_eae218ac.png" group-title="⚽ Bóng Đá",[19:15 01/12] Beijing Guoan vs Ratchaburi (Chuối Tây) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Beijing Guoan vs Ratchaburi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133504_eae218ac.png" group-title="⚽ Bóng Đá",[19:15 01/12] Beijing Guoan vs Ratchaburi (Chuối Tây) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Buriram United vs Kyoto Sanga" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png" group-title="⚽ Bóng Đá",[19:15 01/12] Buriram United vs Kyoto Sanga (Chuối Lá) [HD1]
+#EXTINF:-1 tvg-name="Jeonbuk Motors vs Gamba Osaka" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133955_c8eda616.png" group-title="⚽ Bóng Đá",[17:00 02/12] Jeonbuk Motors vs Gamba Osaka (Chuối Lá) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Buriram United vs Kyoto Sanga" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png" group-title="⚽ Bóng Đá",[19:15 01/12] Buriram United vs Kyoto Sanga (Chuối Lá) [HD2]
+#EXTINF:-1 tvg-name="Jeonbuk Motors vs Gamba Osaka" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133955_c8eda616.png" group-title="⚽ Bóng Đá",[17:00 02/12] Jeonbuk Motors vs Gamba Osaka (Chuối Lá) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Buriram United vs Kyoto Sanga" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131733_ebcabb99.png" group-title="⚽ Bóng Đá",[19:15 01/12] Buriram United vs Kyoto Sanga (Chuối Lá) [FHD]
+#EXTINF:-1 tvg-name="Jeonbuk Motors vs Gamba Osaka" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133955_c8eda616.png" group-title="⚽ Bóng Đá",[17:00 02/12] Jeonbuk Motors vs Gamba Osaka (Chuối Lá) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Johor Darul Takzim FC vs Daejeon Citizen" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133412_4bfd7b04.png" group-title="⚽ Bóng Đá",[19:15 01/12] Johor Darul Takzim FC vs Daejeon Citizen (Chuối Nhỏ) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Johor Darul Takzim FC vs Daejeon Citizen" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133412_4bfd7b04.png" group-title="⚽ Bóng Đá",[19:15 01/12] Johor Darul Takzim FC vs Daejeon Citizen (Chuối Nhỏ) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Johor Darul Takzim FC vs Daejeon Citizen" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133412_4bfd7b04.png" group-title="⚽ Bóng Đá",[19:15 01/12] Johor Darul Takzim FC vs Daejeon Citizen (Chuối Nhỏ) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Korea Republic U17 vs Japan U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145019_41fa3ef6.png" group-title="⚽ Bóng Đá",[20:00 01/12] Korea Republic U17 vs Japan U17 (Chuối Kem) [HD1]
+#EXTINF:-1 tvg-name="Khatoco Khanh Hoa vs TP. Hồ Chí Minh" tvg-logo="https://media.chuoichientv.net/media/20250918_215520_259de84c.png" group-title="⚽ Bóng Đá",[17:00 02/12] Khatoco Khanh Hoa vs TP. Hồ Chí Minh (Chuối Kem) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Korea Republic U17 vs Japan U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145019_41fa3ef6.png" group-title="⚽ Bóng Đá",[20:00 01/12] Korea Republic U17 vs Japan U17 (Chuối Kem) [HD2]
+#EXTINF:-1 tvg-name="Khatoco Khanh Hoa vs TP. Hồ Chí Minh" tvg-logo="https://media.chuoichientv.net/media/20250918_215520_259de84c.png" group-title="⚽ Bóng Đá",[17:00 02/12] Khatoco Khanh Hoa vs TP. Hồ Chí Minh (Chuối Kem) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Korea Republic U17 vs Japan U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145019_41fa3ef6.png" group-title="⚽ Bóng Đá",[20:00 01/12] Korea Republic U17 vs Japan U17 (Chuối Kem) [FHD]
+#EXTINF:-1 tvg-name="Khatoco Khanh Hoa vs TP. Hồ Chí Minh" tvg-logo="https://media.chuoichientv.net/media/20250918_215520_259de84c.png" group-title="⚽ Bóng Đá",[17:00 02/12] Khatoco Khanh Hoa vs TP. Hồ Chí Minh (Chuối Kem) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Serbia U17 vs China PR U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_144548_e0a7ed3f.png" group-title="⚽ Bóng Đá",[20:30 01/12] Serbia U17 vs China PR U17 (Chuối Lửa) [HD1]
+#EXTINF:-1 tvg-name="Viettel vs Persib Bandung" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132405_d46c909a.png" group-title="⚽ Bóng Đá",[17:00 02/12] Viettel vs Persib Bandung (Chuối Già) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Viettel vs Persib Bandung" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132405_d46c909a.png" group-title="⚽ Bóng Đá",[17:00 02/12] Viettel vs Persib Bandung (Chuối Già) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Viettel vs Persib Bandung" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132405_d46c909a.png" group-title="⚽ Bóng Đá",[17:00 02/12] Viettel vs Persib Bandung (Chuối Già) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Quy Nhơn FC vs Becamex Hồ Chí Minh" tvg-logo="https://media.chuoichientv.net/media/20250912_195544_125d9f93.jpeg" group-title="⚽ Bóng Đá",[18:00 02/12] Quy Nhơn FC vs Becamex Hồ Chí Minh (Chuối Nhỏ) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Quy Nhơn FC vs Becamex Hồ Chí Minh" tvg-logo="https://media.chuoichientv.net/media/20250912_195544_125d9f93.jpeg" group-title="⚽ Bóng Đá",[18:00 02/12] Quy Nhơn FC vs Becamex Hồ Chí Minh (Chuối Nhỏ) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Quy Nhơn FC vs Becamex Hồ Chí Minh" tvg-logo="https://media.chuoichientv.net/media/20250912_195544_125d9f93.jpeg" group-title="⚽ Bóng Đá",[18:00 02/12] Quy Nhơn FC vs Becamex Hồ Chí Minh (Chuối Nhỏ) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Port FC vs Kashima" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131734_5b38fa5e.png" group-title="⚽ Bóng Đá",[19:15 02/12] Port FC vs Kashima (Chuối Lửa) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Serbia U17 vs China PR U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_144548_e0a7ed3f.png" group-title="⚽ Bóng Đá",[20:30 01/12] Serbia U17 vs China PR U17 (Chuối Lửa) [HD2]
+#EXTINF:-1 tvg-name="Port FC vs Kashima" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131734_5b38fa5e.png" group-title="⚽ Bóng Đá",[19:15 02/12] Port FC vs Kashima (Chuối Lửa) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Serbia U17 vs China PR U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_144548_e0a7ed3f.png" group-title="⚽ Bóng Đá",[20:30 01/12] Serbia U17 vs China PR U17 (Chuối Lửa) [FHD]
+#EXTINF:-1 tvg-name="Port FC vs Kashima" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131734_5b38fa5e.png" group-title="⚽ Bóng Đá",[19:15 02/12] Port FC vs Kashima (Chuối Lửa) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Egypt U17 vs Colombia U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145015_7edad13f.png" group-title="⚽ Bóng Đá",[22:00 01/12] Egypt U17 vs Colombia U17 (Chuối Nhỏ) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Egypt U17 vs Colombia U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145015_7edad13f.png" group-title="⚽ Bóng Đá",[22:00 01/12] Egypt U17 vs Colombia U17 (Chuối Nhỏ) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Egypt U17 vs Colombia U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145015_7edad13f.png" group-title="⚽ Bóng Đá",[22:00 01/12] Egypt U17 vs Colombia U17 (Chuối Nhỏ) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="France U17 vs Uganda U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_144523_e304fc82.png" group-title="⚽ Bóng Đá",[22:30 01/12] France U17 vs Uganda U17 (Chuối Già) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="France U17 vs Uganda U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_144523_e304fc82.png" group-title="⚽ Bóng Đá",[22:30 01/12] France U17 vs Uganda U17 (Chuối Già) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="France U17 vs Uganda U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_144523_e304fc82.png" group-title="⚽ Bóng Đá",[22:30 01/12] France U17 vs Uganda U17 (Chuối Già) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Venezuela U17 vs Algeria U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145010_b7393fa7.png" group-title="⚽ Bóng Đá",[22:30 01/12] Venezuela U17 vs Algeria U17 (Chuối Lá) [HD1]
+#EXTINF:-1 tvg-name="Real Sociedad vs Real Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125627_f23143f4.png" group-title="⚽ Bóng Đá",[01:00 03/12] Real Sociedad vs Real Madrid (Chuối Lá) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Venezuela U17 vs Algeria U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145010_b7393fa7.png" group-title="⚽ Bóng Đá",[22:30 01/12] Venezuela U17 vs Algeria U17 (Chuối Lá) [HD2]
+#EXTINF:-1 tvg-name="Real Sociedad vs Real Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125627_f23143f4.png" group-title="⚽ Bóng Đá",[01:00 03/12] Real Sociedad vs Real Madrid (Chuối Lá) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Venezuela U17 vs Algeria U17" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_145010_b7393fa7.png" group-title="⚽ Bóng Đá",[22:30 01/12] Venezuela U17 vs Algeria U17 (Chuối Lá) [FHD]
+#EXTINF:-1 tvg-name="Real Sociedad vs Real Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125627_f23143f4.png" group-title="⚽ Bóng Đá",[01:00 03/12] Real Sociedad vs Real Madrid (Chuối Lá) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="VfB Stuttgart vs Dynamo Dresden" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125557_e29a3062.png" group-title="⚽ Bóng Đá",[00:00 02/12] VfB Stuttgart vs Dynamo Dresden (Chuối Sấy) [HD1]
+#EXTINF:-1 tvg-name="Chelsea vs Crystal Palace" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png" group-title="⚽ Bóng Đá",[02:30 03/12] Chelsea vs Crystal Palace (Chuối Sấy) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="VfB Stuttgart vs Dynamo Dresden" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125557_e29a3062.png" group-title="⚽ Bóng Đá",[00:00 02/12] VfB Stuttgart vs Dynamo Dresden (Chuối Sấy) [HD2]
+#EXTINF:-1 tvg-name="Chelsea vs Crystal Palace" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png" group-title="⚽ Bóng Đá",[02:30 03/12] Chelsea vs Crystal Palace (Chuối Sấy) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="VfB Stuttgart vs Dynamo Dresden" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125557_e29a3062.png" group-title="⚽ Bóng Đá",[00:00 02/12] VfB Stuttgart vs Dynamo Dresden (Chuối Sấy) [FHD]
+#EXTINF:-1 tvg-name="Chelsea vs Crystal Palace" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125549_a4353df0.png" group-title="⚽ Bóng Đá",[02:30 03/12] Chelsea vs Crystal Palace (Chuối Sấy) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Pyramids FC vs Future FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" group-title="⚽ Bóng Đá",[01:00 02/12] Pyramids FC vs Future FC (Chuối Tây) [HD1]
+#EXTINF:-1 tvg-name="Liverpool vs Sunderland" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="⚽ Bóng Đá",[02:30 03/12] Liverpool vs Sunderland (Chuối Lửa) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Liverpool vs Sunderland" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="⚽ Bóng Đá",[02:30 03/12] Liverpool vs Sunderland (Chuối Lửa) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Liverpool vs Sunderland" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125546_c0f632e4.png" group-title="⚽ Bóng Đá",[02:30 03/12] Liverpool vs Sunderland (Chuối Lửa) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Manchester City vs Leeds" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png" group-title="⚽ Bóng Đá",[02:30 03/12] Manchester City vs Leeds (Chuối Nhỏ) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Manchester City vs Leeds" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png" group-title="⚽ Bóng Đá",[02:30 03/12] Manchester City vs Leeds (Chuối Nhỏ) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Manchester City vs Leeds" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125550_090f6609.png" group-title="⚽ Bóng Đá",[02:30 03/12] Manchester City vs Leeds (Chuối Nhỏ) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Aston Villa vs Everton" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="⚽ Bóng Đá",[03:15 03/12] Aston Villa vs Everton (Chuối Tây) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Pyramids FC vs Future FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" group-title="⚽ Bóng Đá",[01:00 02/12] Pyramids FC vs Future FC (Chuối Tây) [HD2]
+#EXTINF:-1 tvg-name="Aston Villa vs Everton" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="⚽ Bóng Đá",[03:15 03/12] Aston Villa vs Everton (Chuối Tây) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Pyramids FC vs Future FC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130124_7d50d677.png" group-title="⚽ Bóng Đá",[01:00 02/12] Pyramids FC vs Future FC (Chuối Tây) [FHD]
+#EXTINF:-1 tvg-name="Aston Villa vs Everton" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125552_15f20ce5.png" group-title="⚽ Bóng Đá",[03:15 03/12] Aston Villa vs Everton (Chuối Tây) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Bayern München vs Hertha BSC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png" group-title="⚽ Bóng Đá",[02:45 02/12] Bayern München vs Hertha BSC (Chuối Nhỏ) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Bayern München vs Hertha BSC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png" group-title="⚽ Bóng Đá",[02:45 02/12] Bayern München vs Hertha BSC (Chuối Nhỏ) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Bayern München vs Hertha BSC" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125553_909d7704.png" group-title="⚽ Bóng Đá",[02:45 02/12] Bayern München vs Hertha BSC (Chuối Nhỏ) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Borussia Mönchengladbach vs SV Darmstadt 98" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125554_b218cb7e.png" group-title="⚽ Bóng Đá",[02:45 02/12] Borussia Mönchengladbach vs SV Darmstadt 98 (Chuối Chao) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Borussia Mönchengladbach vs SV Darmstadt 98" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125554_b218cb7e.png" group-title="⚽ Bóng Đá",[02:45 02/12] Borussia Mönchengladbach vs SV Darmstadt 98 (Chuối Chao) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Borussia Mönchengladbach vs SV Darmstadt 98" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125554_b218cb7e.png" group-title="⚽ Bóng Đá",[02:45 02/12] Borussia Mönchengladbach vs SV Darmstadt 98 (Chuối Chao) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Coventry vs Ipswich" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130857_3064f92b.png" group-title="⚽ Bóng Đá",[03:00 02/12] Coventry vs Ipswich (Trốc Tru) [HD1]
+#EXTINF:-1 tvg-name="Brentford vs Arsenal" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png" group-title="⚽ Bóng Đá",[03:15 03/12] Brentford vs Arsenal (Trốc Tru) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Coventry vs Ipswich" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130857_3064f92b.png" group-title="⚽ Bóng Đá",[03:00 02/12] Coventry vs Ipswich (Trốc Tru) [HD2]
+#EXTINF:-1 tvg-name="Brentford vs Arsenal" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png" group-title="⚽ Bóng Đá",[03:15 03/12] Brentford vs Arsenal (Trốc Tru) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Coventry vs Ipswich" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130857_3064f92b.png" group-title="⚽ Bóng Đá",[03:00 02/12] Coventry vs Ipswich (Trốc Tru) [FHD]
+#EXTINF:-1 tvg-name="Brentford vs Arsenal" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125551_69278a74.png" group-title="⚽ Bóng Đá",[03:15 03/12] Brentford vs Arsenal (Trốc Tru) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Inter vs Genoa" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png" group-title="⚽ Bóng Đá",[03:00 02/12] Inter vs Genoa (Chuối Già) [HD1]
+#EXTINF:-1 tvg-name="Newcastle vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png" group-title="⚽ Bóng Đá",[03:15 03/12] Newcastle vs Manchester United (Chuối Già) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Inter vs Genoa" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png" group-title="⚽ Bóng Đá",[03:00 02/12] Inter vs Genoa (Chuối Già) [HD2]
+#EXTINF:-1 tvg-name="Newcastle vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png" group-title="⚽ Bóng Đá",[03:15 03/12] Newcastle vs Manchester United (Chuối Già) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Inter vs Genoa" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125605_14c915ad.png" group-title="⚽ Bóng Đá",[03:00 02/12] Inter vs Genoa (Chuối Già) [FHD]
+#EXTINF:-1 tvg-name="Newcastle vs Manchester United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125545_2cdfd5d4.png" group-title="⚽ Bóng Đá",[03:15 03/12] Newcastle vs Manchester United (Chuối Già) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Extremadura 1924 vs Real Betis" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_135011_de9154da.png" group-title="⚽ Bóng Đá",[03:00 02/12] Extremadura 1924 vs Real Betis (Chuối Lá) [HD1]
+#EXTINF:-1 tvg-name="Barcelona vs Atletico Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png" group-title="⚽ Bóng Đá",[03:30 03/12] Barcelona vs Atletico Madrid (Chuối Chao) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Extremadura 1924 vs Real Betis" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_135011_de9154da.png" group-title="⚽ Bóng Đá",[03:00 02/12] Extremadura 1924 vs Real Betis (Chuối Lá) [HD2]
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Barcelona vs Atletico Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png" group-title="⚽ Bóng Đá",[03:30 03/12] Barcelona vs Atletico Madrid (Chuối Chao) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Extremadura 1924 vs Real Betis" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_135011_de9154da.png" group-title="⚽ Bóng Đá",[03:00 02/12] Extremadura 1924 vs Real Betis (Chuối Lá) [FHD]
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Barcelona vs Atletico Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png" group-title="⚽ Bóng Đá",[03:30 03/12] Barcelona vs Atletico Madrid (Chuối Chao) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Bucaramanga vs Deportivo Cali" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png" group-title="⚽ Bóng Đá",[06:20 02/12] Bucaramanga vs Deportivo Cali (Trốc Tru) [HD1]
+https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Cukaricki vs Javor" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133927_5c6c5cb5.png" group-title="⚽ Bóng Đá",[21:30 02/12] Cukaricki vs Javor (Chuối Nhỏ) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Cukaricki vs Javor" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133927_5c6c5cb5.png" group-title="⚽ Bóng Đá",[21:30 02/12] Cukaricki vs Javor (Chuối Nhỏ) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Cukaricki vs Javor" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133927_5c6c5cb5.png" group-title="⚽ Bóng Đá",[21:30 02/12] Cukaricki vs Javor (Chuối Nhỏ) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="El Gouna FC vs Enppi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130127_d5250566.png" group-title="⚽ Bóng Đá",[22:00 02/12] El Gouna FC vs Enppi (Chuối Chao) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="El Gouna FC vs Enppi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130127_d5250566.png" group-title="⚽ Bóng Đá",[22:00 02/12] El Gouna FC vs Enppi (Chuối Chao) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="El Gouna FC vs Enppi" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130127_d5250566.png" group-title="⚽ Bóng Đá",[22:00 02/12] El Gouna FC vs Enppi (Chuối Chao) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Ceramica Cleopatra vs Ghazl El Mehalla" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130129_9aae3cbc.png" group-title="⚽ Bóng Đá",[22:00 02/12] Ceramica Cleopatra vs Ghazl El Mehalla (Chuối Già) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Ceramica Cleopatra vs Ghazl El Mehalla" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130129_9aae3cbc.png" group-title="⚽ Bóng Đá",[22:00 02/12] Ceramica Cleopatra vs Ghazl El Mehalla (Chuối Già) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Ceramica Cleopatra vs Ghazl El Mehalla" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130129_9aae3cbc.png" group-title="⚽ Bóng Đá",[22:00 02/12] Ceramica Cleopatra vs Ghazl El Mehalla (Chuối Già) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Zlin vs Plzen" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134755_b99a69c0.png" group-title="⚽ Bóng Đá",[23:00 02/12] Zlin vs Plzen (Trốc Tru) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Bucaramanga vs Deportivo Cali" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png" group-title="⚽ Bóng Đá",[06:20 02/12] Bucaramanga vs Deportivo Cali (Trốc Tru) [HD2]
+#EXTINF:-1 tvg-name="Zlin vs Plzen" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134755_b99a69c0.png" group-title="⚽ Bóng Đá",[23:00 02/12] Zlin vs Plzen (Trốc Tru) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Bucaramanga vs Deportivo Cali" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133533_2eb7128c.png" group-title="⚽ Bóng Đá",[06:20 02/12] Bucaramanga vs Deportivo Cali (Trốc Tru) [FHD]
+#EXTINF:-1 tvg-name="Zlin vs Plzen" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134755_b99a69c0.png" group-title="⚽ Bóng Đá",[23:00 02/12] Zlin vs Plzen (Trốc Tru) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="America de Cali vs Millonarios" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133535_5cc2515d.png" group-title="⚽ Bóng Đá",[08:30 02/12] America de Cali vs Millonarios (Chuối Kem) [HD1]
+#EXTINF:-1 tvg-name="Eintracht Frankfurt vs Borussia Dortmund" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_bdd9ff42.png" group-title="⚽ Bóng Đá",[02:45 03/12] Eintracht Frankfurt vs Borussia Dortmund (Chuối Kem) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="America de Cali vs Millonarios" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133535_5cc2515d.png" group-title="⚽ Bóng Đá",[08:30 02/12] America de Cali vs Millonarios (Chuối Kem) [HD2]
+#EXTINF:-1 tvg-name="Eintracht Frankfurt vs Borussia Dortmund" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_bdd9ff42.png" group-title="⚽ Bóng Đá",[02:45 03/12] Eintracht Frankfurt vs Borussia Dortmund (Chuối Kem) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="America de Cali vs Millonarios" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133535_5cc2515d.png" group-title="⚽ Bóng Đá",[08:30 02/12] America de Cali vs Millonarios (Chuối Kem) [FHD]
+#EXTINF:-1 tvg-name="Eintracht Frankfurt vs Borussia Dortmund" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125556_bdd9ff42.png" group-title="⚽ Bóng Đá",[02:45 03/12] Eintracht Frankfurt vs Borussia Dortmund (Chuối Kem) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Công An Nhân Dân vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20261128_111723_dae39713.jpg" group-title="🏐 Bóng Chuyền",[19:00 01/12] Công An Nhân Dân vs Quân Đội (Chuối Sấy) [HD1]
+#EXTINF:-1 tvg-name="Boca Juniors vs Platense" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131432_a5a02afb.png" group-title="⚽ Bóng Đá",[06:00 03/12] Boca Juniors vs Platense (Trốc Tru) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Boca Juniors vs Platense" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131432_a5a02afb.png" group-title="⚽ Bóng Đá",[06:00 03/12] Boca Juniors vs Platense (Trốc Tru) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Boca Juniors vs Platense" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131432_a5a02afb.png" group-title="⚽ Bóng Đá",[06:00 03/12] Boca Juniors vs Platense (Trốc Tru) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Santos vs Botafogo" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125543_aea83401.png" group-title="⚽ Bóng Đá",[07:30 03/12] Santos vs Botafogo (Chuối Sấy) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Công An Nhân Dân vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20261128_111723_dae39713.jpg" group-title="🏐 Bóng Chuyền",[19:00 01/12] Công An Nhân Dân vs Quân Đội (Chuối Sấy) [HD2]
+#EXTINF:-1 tvg-name="Santos vs Botafogo" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125543_aea83401.png" group-title="⚽ Bóng Đá",[07:30 03/12] Santos vs Botafogo (Chuối Sấy) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Công An Nhân Dân vs Quân Đội" tvg-logo="https://media.chuoichientv.net/media/20261128_111723_dae39713.jpg" group-title="🏐 Bóng Chuyền",[19:00 01/12] Công An Nhân Dân vs Quân Đội (Chuối Sấy) [FHD]
+#EXTINF:-1 tvg-name="Santos vs Botafogo" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125543_aea83401.png" group-title="⚽ Bóng Đá",[07:30 03/12] Santos vs Botafogo (Chuối Sấy) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Atletico Nacional vs Santa Fe" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133535_bc746ccd.png" group-title="⚽ Bóng Đá",[08:30 03/12] Atletico Nacional vs Santa Fe (Chuối Tây) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Atletico Nacional vs Santa Fe" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133535_bc746ccd.png" group-title="⚽ Bóng Đá",[08:30 03/12] Atletico Nacional vs Santa Fe (Chuối Tây) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Atletico Nacional vs Santa Fe" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133535_bc746ccd.png" group-title="⚽ Bóng Đá",[08:30 03/12] Atletico Nacional vs Santa Fe (Chuối Tây) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Toluca vs Cruz Azul" tvg-logo="https://media.chuoichientv.net/media/20250921_010707_d23dff4c.png" group-title="⚽ Bóng Đá",[09:00 03/12] Toluca vs Cruz Azul (Chuối Lá) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Toluca vs Cruz Azul" tvg-logo="https://media.chuoichientv.net/media/20250921_010707_d23dff4c.png" group-title="⚽ Bóng Đá",[09:00 03/12] Toluca vs Cruz Azul (Chuối Lá) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Toluca vs Cruz Azul" tvg-logo="https://media.chuoichientv.net/media/20250921_010707_d23dff4c.png" group-title="⚽ Bóng Đá",[09:00 03/12] Toluca vs Cruz Azul (Chuối Lá) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Ninh Binh vs Vĩnh Long" tvg-logo="https://media.chuoichientv.net/media/20261031_095825_9853fdd5.png" group-title="🏐 Bóng Chuyền",[16:30 02/12] Ninh Binh vs Vĩnh Long (Chuối Tây) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Ninh Binh vs Vĩnh Long" tvg-logo="https://media.chuoichientv.net/media/20261031_095825_9853fdd5.png" group-title="🏐 Bóng Chuyền",[16:30 02/12] Ninh Binh vs Vĩnh Long (Chuối Tây) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Ninh Binh vs Vĩnh Long" tvg-logo="https://media.chuoichientv.net/media/20261031_095825_9853fdd5.png" group-title="🏐 Bóng Chuyền",[16:30 02/12] Ninh Binh vs Vĩnh Long (Chuối Tây) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Geleximco Hưng Yên vs Ninh Binh" tvg-logo="https://media.chuoichientv.net/media/20251008_222103_1442d439.png" group-title="🏐 Bóng Chuyền",[19:00 02/12] Geleximco Hưng Yên vs Ninh Binh (Chuối Kem) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Geleximco Hưng Yên vs Ninh Binh" tvg-logo="https://media.chuoichientv.net/media/20251008_222103_1442d439.png" group-title="🏐 Bóng Chuyền",[19:00 02/12] Geleximco Hưng Yên vs Ninh Binh (Chuối Kem) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Geleximco Hưng Yên vs Ninh Binh" tvg-logo="https://media.chuoichientv.net/media/20251008_222103_1442d439.png" group-title="🏐 Bóng Chuyền",[19:00 02/12] Geleximco Hưng Yên vs Ninh Binh (Chuối Kem) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
