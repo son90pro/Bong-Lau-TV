@@ -1,40 +1,4 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0" refreshrate="30"
-#EXTINF:-1 tvg-name="Ajax vs Getafe" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125608_125bbbe0.png" group-title="⚽ Bóng Đá",[03:00 18/12] Ajax vs Getafe (Chuối Chao) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Ajax vs Getafe" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125608_125bbbe0.png" group-title="⚽ Bóng Đá",[03:00 18/12] Ajax vs Getafe (Chuối Chao) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Ajax vs Getafe" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125608_125bbbe0.png" group-title="⚽ Bóng Đá",[03:00 18/12] Ajax vs Getafe (Chuối Chao) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Fleetwood Town vs Everton" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130904_95bc912d.png" group-title="⚽ Bóng Đá",[03:00 18/12] Fleetwood Town vs Everton (Trốc Tru) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Fleetwood Town vs Everton" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130904_95bc912d.png" group-title="⚽ Bóng Đá",[03:00 18/12] Fleetwood Town vs Everton (Trốc Tru) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Fleetwood Town vs Everton" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130904_95bc912d.png" group-title="⚽ Bóng Đá",[03:00 18/12] Fleetwood Town vs Everton (Trốc Tru) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Granada CF vs Athletic Club" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133418_bf7621c6.png" group-title="⚽ Bóng Đá",[03:00 18/12] Granada CF vs Athletic Club (Chuối Kem) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Granada CF vs Athletic Club" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133418_bf7621c6.png" group-title="⚽ Bóng Đá",[03:00 18/12] Granada CF vs Athletic Club (Chuối Kem) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Granada CF vs Athletic Club" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133418_bf7621c6.png" group-title="⚽ Bóng Đá",[03:00 18/12] Granada CF vs Athletic Club (Chuối Kem) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Real Ávila vs Real Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_135003_8cdc1fe8.png" group-title="⚽ Bóng Đá",[03:00 18/12] Real Ávila vs Real Madrid (Chuối Tây) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Real Ávila vs Real Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_135003_8cdc1fe8.png" group-title="⚽ Bóng Đá",[03:00 18/12] Real Ávila vs Real Madrid (Chuối Tây) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Real Ávila vs Real Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_135003_8cdc1fe8.png" group-title="⚽ Bóng Đá",[03:00 18/12] Real Ávila vs Real Madrid (Chuối Tây) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Persik Kediri vs Malut United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134620_da259809.png" group-title="⚽ Bóng Đá",[15:30 18/12] Persik Kediri vs Malut United (Chuối Chao) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
