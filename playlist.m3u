@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0" refreshrate="30"
-#EXTINF:-1 tvg-name="Persik Kediri vs Malut United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134620_da259809.png" group-title="⚽ Bóng Đá",[15:30 18/12] Persik Kediri vs Malut United (Chuối Chao) [HD1]
+#EXTINF:-1 tvg-name="PSS Sleman vs Persijap" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134619_ae32ec34.png" group-title="⚽ Bóng Đá",[15:30 18/12] PSS Sleman vs Persijap (Chuối Chao) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Persik Kediri vs Malut United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134620_da259809.png" group-title="⚽ Bóng Đá",[15:30 18/12] Persik Kediri vs Malut United (Chuối Chao) [HD2]
+#EXTINF:-1 tvg-name="PSS Sleman vs Persijap" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134619_ae32ec34.png" group-title="⚽ Bóng Đá",[15:30 18/12] PSS Sleman vs Persijap (Chuối Chao) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Persik Kediri vs Malut United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134620_da259809.png" group-title="⚽ Bóng Đá",[15:30 18/12] Persik Kediri vs Malut United (Chuối Chao) [FHD]
+#EXTINF:-1 tvg-name="PSS Sleman vs Persijap" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134619_ae32ec34.png" group-title="⚽ Bóng Đá",[15:30 18/12] PSS Sleman vs Persijap (Chuối Chao) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Sydney vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="⚽ Bóng Đá",[15:40 18/12] Sydney vs Perth Glory (Chuối Lá) [HD1]
