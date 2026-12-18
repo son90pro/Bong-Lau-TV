@@ -1,40 +1,4 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0" refreshrate="30"
-#EXTINF:-1 tvg-name="PSS Sleman vs Persijap" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134619_ae32ec34.png" group-title="⚽ Bóng Đá",[15:30 18/12] PSS Sleman vs Persijap (Chuối Chao) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="PSS Sleman vs Persijap" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134619_ae32ec34.png" group-title="⚽ Bóng Đá",[15:30 18/12] PSS Sleman vs Persijap (Chuối Chao) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="PSS Sleman vs Persijap" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134619_ae32ec34.png" group-title="⚽ Bóng Đá",[15:30 18/12] PSS Sleman vs Persijap (Chuối Chao) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Sydney vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="⚽ Bóng Đá",[15:40 18/12] Sydney vs Perth Glory (Chuối Lá) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Sydney vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="⚽ Bóng Đá",[15:40 18/12] Sydney vs Perth Glory (Chuối Lá) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Sydney vs Perth Glory" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130440_53d90f93.png" group-title="⚽ Bóng Đá",[15:40 18/12] Sydney vs Perth Glory (Chuối Lá) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Johor Darul Takzim FC vs Sabah FA" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133412_4bfd7b04.png" group-title="⚽ Bóng Đá",[16:30 18/12] Johor Darul Takzim FC vs Sabah FA (Chuối Lửa) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Johor Darul Takzim FC vs Sabah FA" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133412_4bfd7b04.png" group-title="⚽ Bóng Đá",[16:30 18/12] Johor Darul Takzim FC vs Sabah FA (Chuối Lửa) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Johor Darul Takzim FC vs Sabah FA" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133412_4bfd7b04.png" group-title="⚽ Bóng Đá",[16:30 18/12] Johor Darul Takzim FC vs Sabah FA (Chuối Lửa) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Bình Minh Sài Gòn vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20261022_090126_ee34d169.png" group-title="⚽ Bóng Đá",[17:00 18/12] Bình Minh Sài Gòn vs PVF-CAND (Chuối Tây) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Bình Minh Sài Gòn vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20261022_090126_ee34d169.png" group-title="⚽ Bóng Đá",[17:00 18/12] Bình Minh Sài Gòn vs PVF-CAND (Chuối Tây) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Bình Minh Sài Gòn vs PVF-CAND" tvg-logo="https://media.chuoichientv.net/media/20261022_090126_ee34d169.png" group-title="⚽ Bóng Đá",[17:00 18/12] Bình Minh Sài Gòn vs PVF-CAND (Chuối Tây) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Viettel vs Hoang Anh Gia Lai" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132405_d46c909a.png" group-title="⚽ Bóng Đá",[19:15 18/12] Viettel vs Hoang Anh Gia Lai (Chuối Già) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoigia/playlist.m3u8|Referer=https://live.chuoichien.tv/
@@ -116,15 +80,6 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|
 #EXTINF:-1 tvg-name="Lecce vs Inter" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125606_5147c1a2.png" group-title="⚽ Bóng Đá",[02:45 19/12] Lecce vs Inter (Chuối Già) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Vancouver Whitecaps vs New England Revolution" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131603_38c19e6b.png" group-title="⚽ Bóng Đá",[09:00 19/12] Vancouver Whitecaps vs New England Revolution (Chuối Sấy) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Vancouver Whitecaps vs New England Revolution" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131603_38c19e6b.png" group-title="⚽ Bóng Đá",[09:00 19/12] Vancouver Whitecaps vs New England Revolution (Chuối Sấy) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Vancouver Whitecaps vs New England Revolution" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_131603_38c19e6b.png" group-title="⚽ Bóng Đá",[09:00 19/12] Vancouver Whitecaps vs New England Revolution (Chuối Sấy) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Monterrey W vs América W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_143656_1a6867bd.png" group-title="⚽ Bóng Đá",[09:00 19/12] Monterrey W vs América W (Chuối Nhỏ) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoinho/playlist.m3u8|Referer=https://live.chuoichien.tv/
@@ -485,24 +440,15 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoigiahd/playlist.m3u8|
 #EXTINF:-1 tvg-name="Deportivo La Coruna vs Real Madrid" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133417_d0c889f0.png" group-title="⚽ Bóng Đá",[03:00 21/12] Deportivo La Coruna vs Real Madrid (Chuối Già) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoigiahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Gunma Bank Green Wings W vs Himeji Victorina W" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png" group-title="🏐 Bóng Chuyền",[16:35 18/12] Gunma Bank Green Wings W vs Himeji Victorina W (Chuối Kem) [HD1]
+#EXTINF:-1 tvg-name="Hisamitsu Springs W vs Ageo W" tvg-logo="https://media.chuoichientv.net/media/20251107_144450_2fc776cf.png" group-title="🏐 Bóng Chuyền",[11:00 19/12] Hisamitsu Springs W vs Ageo W (Chuối Sấy) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Gunma Bank Green Wings W vs Himeji Victorina W" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png" group-title="🏐 Bóng Chuyền",[16:35 18/12] Gunma Bank Green Wings W vs Himeji Victorina W (Chuối Kem) [HD2]
+https://gckc0525.edgemaxcdn.org/live/chuoisay/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Hisamitsu Springs W vs Ageo W" tvg-logo="https://media.chuoichientv.net/media/20251107_144450_2fc776cf.png" group-title="🏐 Bóng Chuyền",[11:00 19/12] Hisamitsu Springs W vs Ageo W (Chuối Sấy) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Gunma Bank Green Wings W vs Himeji Victorina W" tvg-logo="https://media.chuoichientv.net/media/20251011_220657_399c6a8e.png" group-title="🏐 Bóng Chuyền",[16:35 18/12] Gunma Bank Green Wings W vs Himeji Victorina W (Chuối Kem) [FHD]
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Hisamitsu Springs W vs Ageo W" tvg-logo="https://media.chuoichientv.net/media/20251107_144450_2fc776cf.png" group-title="🏐 Bóng Chuyền",[11:00 19/12] Hisamitsu Springs W vs Ageo W (Chuối Sấy) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Hisamitsu Springs W vs Ageo W" tvg-logo="https://media.chuoichientv.net/media/20251107_144450_2fc776cf.png" group-title="🏐 Bóng Chuyền",[11:00 19/12] Hisamitsu Springs W vs Ageo W (Chuối Kem) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Hisamitsu Springs W vs Ageo W" tvg-logo="https://media.chuoichientv.net/media/20251107_144450_2fc776cf.png" group-title="🏐 Bóng Chuyền",[11:00 19/12] Hisamitsu Springs W vs Ageo W (Chuối Kem) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Hisamitsu Springs W vs Ageo W" tvg-logo="https://media.chuoichientv.net/media/20251107_144450_2fc776cf.png" group-title="🏐 Bóng Chuyền",[11:00 19/12] Hisamitsu Springs W vs Ageo W (Chuối Kem) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoisayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Okayama Seagulls W vs Osaka Marvelous W" tvg-logo="https://media.chuoichientv.net/media/20251009_205314_04bcc920.png" group-title="🏐 Bóng Chuyền",[12:00 19/12] Okayama Seagulls W vs Osaka Marvelous W (Chuối Lửa) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
