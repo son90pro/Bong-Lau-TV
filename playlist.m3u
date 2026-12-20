@@ -1,31 +1,4 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0" refreshrate="30"
-#EXTINF:-1 tvg-name="AS Roma vs Juventus" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png" group-title="⚽ Bóng Đá",[02:45 20/12] AS Roma vs Juventus (Trốc Tru) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="AS Roma vs Juventus" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png" group-title="⚽ Bóng Đá",[02:45 20/12] AS Roma vs Juventus (Trốc Tru) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="AS Roma vs Juventus" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125602_12e06f1d.png" group-title="⚽ Bóng Đá",[02:45 20/12] AS Roma vs Juventus (Trốc Tru) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/troctruhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Barcelona vs Real Sociedad" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png" group-title="⚽ Bóng Đá",[03:00 20/12] Barcelona vs Real Sociedad (Chuối Chao) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Barcelona vs Real Sociedad" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png" group-title="⚽ Bóng Đá",[03:00 20/12] Barcelona vs Real Sociedad (Chuối Chao) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Barcelona vs Real Sociedad" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_125621_92132918.png" group-title="⚽ Bóng Đá",[03:00 20/12] Barcelona vs Real Sociedad (Chuối Chao) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Saint-Pierre Milizac vs Paris Saint Germain" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130031_7670cc2d.png" group-title="⚽ Bóng Đá",[03:00 20/12] Saint-Pierre Milizac vs Paris Saint Germain (Chuối Lá) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Saint-Pierre Milizac vs Paris Saint Germain" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130031_7670cc2d.png" group-title="⚽ Bóng Đá",[03:00 20/12] Saint-Pierre Milizac vs Paris Saint Germain (Chuối Lá) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Saint-Pierre Milizac vs Paris Saint Germain" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130031_7670cc2d.png" group-title="⚽ Bóng Đá",[03:00 20/12] Saint-Pierre Milizac vs Paris Saint Germain (Chuối Lá) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Once Caldas vs America de Cali" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133535_9251abf9.png" group-title="⚽ Bóng Đá",[06:00 20/12] Once Caldas vs America de Cali (Trốc Tru) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/troctru/playlist.m3u8|Referer=https://live.chuoichien.tv/
