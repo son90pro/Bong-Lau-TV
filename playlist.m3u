@@ -1,11 +1,11 @@
 #EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0" refreshrate="30"
-#EXTINF:-1 tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="⚽ Bóng Đá",[12:50 31/12] Central Coast Mariners W vs Melbourne City W (Chuối Chao) [HD1]
+#EXTINF:-1 tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="⚽ Bóng Đá",[12:15 31/12] Central Coast Mariners W vs Melbourne City W (Chuối Chao) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichao/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="⚽ Bóng Đá",[12:50 31/12] Central Coast Mariners W vs Melbourne City W (Chuối Chao) [HD2]
+#EXTINF:-1 tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="⚽ Bóng Đá",[12:15 31/12] Central Coast Mariners W vs Melbourne City W (Chuối Chao) [HD2]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="⚽ Bóng Đá",[12:50 31/12] Central Coast Mariners W vs Melbourne City W (Chuối Chao) [FHD]
+#EXTINF:-1 tvg-name="Central Coast Mariners W vs Melbourne City W" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_133807_541a3f6d.png" group-title="⚽ Bóng Đá",[12:15 31/12] Central Coast Mariners W vs Melbourne City W (Chuối Chao) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoichaohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Central Coast Mariners vs Melbourne City" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130439_20e4bfd2.png" group-title="⚽ Bóng Đá",[15:00 31/12] Central Coast Mariners vs Melbourne City (Chuối Tây) [HD1]
@@ -71,6 +71,33 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoinho/playlist.m3u8|Re
 #EXTINF:-1 tvg-name="Al-Ittihad FC vs Al Taawon" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_134004_7d88a6fc.png" group-title="⚽ Bóng Đá",[00:00 01/01] Al-Ittihad FC vs Al Taawon (Chuối Nhỏ) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoinhohd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Mynavi Sendai vs Albirex Niigata W" tvg-logo="https://media.chuoichientv.net/media/20261231_024055_d897f16b.png" group-title="⚽ Bóng Đá",[08:05 01/01] Mynavi Sendai vs Albirex Niigata W (Chuối Tây) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitay/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Mynavi Sendai vs Albirex Niigata W" tvg-logo="https://media.chuoichientv.net/media/20261231_024055_d897f16b.png" group-title="⚽ Bóng Đá",[08:05 01/01] Mynavi Sendai vs Albirex Niigata W (Chuối Tây) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Mynavi Sendai vs Albirex Niigata W" tvg-logo="https://media.chuoichientv.net/media/20261231_024055_d897f16b.png" group-title="⚽ Bóng Đá",[08:05 01/01] Mynavi Sendai vs Albirex Niigata W (Chuối Tây) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoitayhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Auckland vs Adelaide United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130443_a516ed27.png" group-title="⚽ Bóng Đá",[11:00 01/01] Auckland vs Adelaide United (Chuối Lá) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoila/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Auckland vs Adelaide United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130443_a516ed27.png" group-title="⚽ Bóng Đá",[11:00 01/01] Auckland vs Adelaide United (Chuối Lá) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Auckland vs Adelaide United" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_130443_a516ed27.png" group-title="⚽ Bóng Đá",[11:00 01/01] Auckland vs Adelaide United (Chuối Lá) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoilahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Kashima vs Gamba Osaka" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png" group-title="⚽ Bóng Đá",[11:45 01/01] Kashima vs Gamba Osaka (Chuối Kem) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoikem/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Kashima vs Gamba Osaka" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png" group-title="⚽ Bóng Đá",[11:45 01/01] Kashima vs Gamba Osaka (Chuối Kem) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Kashima vs Gamba Osaka" tvg-logo="https://media.chuoichientv.net/media/uploads/20250623_132411_ccc1be3a.png" group-title="⚽ Bóng Đá",[11:45 01/01] Kashima vs Gamba Osaka (Chuối Kem) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoikemhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Charlotte Hornets vs San Antonio Spurs" tvg-logo="https://media.chuoichientv.net/media/20251111_180554_d44d3adc.png" group-title="🏀 Bóng Rổ",[01:00 01/01] Charlotte Hornets vs San Antonio Spurs (Chuối Minh) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiminh/playlist.m3u8|Referer=https://live.chuoichien.tv/
@@ -80,15 +107,6 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoiminh/playlist.m3u8|R
 #EXTINF:-1 tvg-name="Charlotte Hornets vs San Antonio Spurs" tvg-logo="https://media.chuoichientv.net/media/20251111_180554_d44d3adc.png" group-title="🏀 Bóng Rổ",[01:00 01/01] Charlotte Hornets vs San Antonio Spurs (Chuối Minh) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Atlanta Hawks vs Milwaukee Bucks" tvg-logo="https://media.chuoichientv.net/media/20251111_181722_d5c215b2.png" group-title="🏀 Bóng Rổ",[03:00 01/01] Atlanta Hawks vs Milwaukee Bucks (Chuối Lửa) [HD1]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Atlanta Hawks vs Milwaukee Bucks" tvg-logo="https://media.chuoichientv.net/media/20251111_181722_d5c215b2.png" group-title="🏀 Bóng Rổ",[03:00 01/01] Atlanta Hawks vs Milwaukee Bucks (Chuối Lửa) [HD2]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
-#EXTINF:-1 tvg-name="Atlanta Hawks vs Milwaukee Bucks" tvg-logo="https://media.chuoichientv.net/media/20251111_181722_d5c215b2.png" group-title="🏀 Bóng Rổ",[03:00 01/01] Atlanta Hawks vs Milwaukee Bucks (Chuối Lửa) [FHD]
-#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
-https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
 #EXTINF:-1 tvg-name="Minnesota Timberwolves vs Denver Nuggets" tvg-logo="https://media.chuoichientv.net/media/20251113_163818_39a845aa.png" group-title="🏀 Bóng Rổ",[04:00 01/01] Minnesota Timberwolves vs Denver Nuggets (Chuối Minh) [HD1]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiminh/playlist.m3u8|Referer=https://live.chuoichien.tv/
@@ -116,3 +134,12 @@ https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoiminh/playlist.m3u8|R
 #EXTINF:-1 tvg-name="New Orleans Pelicans vs Los Angeles Lakers" tvg-logo="https://media.chuoichientv.net/media/20251112_234102_6526a357.png" group-title="🏀 Bóng Rổ",[08:00 01/01] New Orleans Pelicans vs Los Angeles Lakers (Chuối Minh) [FHD]
 #EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
 https://gckc0525.edgemaxcdn.org/live/chuoiminhhd/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Phoenix Suns vs New York Knicks" tvg-logo="https://media.chuoichientv.net/media/20251111_183400_d2019c14.png" group-title="🏀 Bóng Rổ",[09:00 01/01] Phoenix Suns vs New York Knicks (Chuối Lửa) [HD1]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Phoenix Suns vs New York Knicks" tvg-logo="https://media.chuoichientv.net/media/20251111_183400_d2019c14.png" group-title="🏀 Bóng Rổ",[09:00 01/01] Phoenix Suns vs New York Knicks (Chuối Lửa) [HD2]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://stm9ee346727718.stream.hdplaylink.com/cctvlive/chuoilua/playlist.m3u8|Referer=https://live.chuoichien.tv/
+#EXTINF:-1 tvg-name="Phoenix Suns vs New York Knicks" tvg-logo="https://media.chuoichientv.net/media/20251111_183400_d2019c14.png" group-title="🏀 Bóng Rổ",[09:00 01/01] Phoenix Suns vs New York Knicks (Chuối Lửa) [FHD]
+#EXTVLCOPT:http-referrer=https://live.chuoichien.tv/
+https://gckc0525.edgemaxcdn.org/live/chuoiluahd/playlist.m3u8|Referer=https://live.chuoichien.tv/
